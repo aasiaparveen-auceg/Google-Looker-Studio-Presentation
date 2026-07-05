@@ -10,3 +10,7 @@ This presentation contains the introduction lession to a Data Visualization Tool
 - How to structure presenatations for a large audience
 - Step by step introducction to a tool and hands on demo
 - Presentation Skills
+
+## Preview
+[Presentation Link](https://canva.link/f8z8q4tua8mxofn)
+> Click the above link to view the presentation on Canva
